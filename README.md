@@ -81,7 +81,7 @@ Or add the address in the MCP servers of the Codex app. Codex asks you to sign i
 | `get_topic` | One topic: what it is about and its works, newest first. | `topic` (slug, name or page), `limit`, `offset` |
 | `get_creator` | A designer, studio or brand: their page, website and works, newest first. | `creator` (name, former name, id or page), `limit` |
 | `similar_works` | Works that look like, or share the theme of, the works given, as “More like this” does on a work's page; or works in the spirit of one of your collections that are not in it yet. Closest first. | `works` (1 to 5) or `collection`, `limit` |
-| `look_at_works` | Returns the stills of up to four works, so the assistant can judge color, mood, composition and style for itself. | `works` (1 to 4) |
+| `look_at_works` | Returns small (~540 px) preview stills of up to four works, each paired with its creator credit and Memorables page link, so the assistant can judge color, mood, composition and style without fetching full-resolution assets or videos. | `works` (1 to 4) |
 | `design_direction` | Reads works, or one of your collections, as one direction to build from: what they share (tools, techniques, styles, formats, colors, subjects), the hex palette they add up to with its dominant color families, how each looks and moves, their creators credited, and up to four works close to them all. | `works` (1 to 8) or `collection` |
 | `list_collections` | Your collections, last changed first, private ones included. | none |
 | `get_collection` | One of your collections and its works, in your order. | `collection`, `limit`, `offset` |
@@ -105,7 +105,7 @@ Clients that show MCP prompts (Claude and Cursor list them as commands) offer fo
 | Prompt | What it does | Arguments |
 | --- | --- | --- |
 | `build_moodboard` | Searches for a brief, looks at the best candidates, then makes a collection of the works chosen, each credited. | `brief`, `category`, `private` |
-| `art_direction_brief` | Turns one of your collections, or a few works, into an art direction and implementation brief: palette, type, layout, motion and interaction, tools, credited references. | `collection` or `works`, `goal` |
+| `art_direction_brief` | Synthesizes a collection or several works into an original art direction brief: shared palette, type, layout, motion and interaction principles, tools and credited references (never to clone a single piece). | `collection` or `works`, `goal` |
 | `expand_collection` | Finds works in the spirit of one of your collections and proposes them; nothing is added until you say which. | `collection`, `count` |
 | `add_vault_component` | Picks a Memorables Vault component for a goal, reads its controls and returns tuned code (React, vanilla JS or Webflow) ready to integrate. | `goal`, `format`, `theme` |
 
@@ -120,7 +120,7 @@ Clients that show MCP prompts (Claude and Cursor list them as commands) offer fo
 
 ## Credit and ethics
 
-Memorables curates and credits; it does not own the works. Every result names its creator and links its Memorables page, which links the original post, and an assistant using this server is asked to do the same whenever it shows a work. The server serves small stills and curation notes, never video files or bulk exports, and never uses works to train AI models. If a creator corrects a credit or removes a work from Memorables, it updates or leaves the server with it; requests can be sent via [memorabl.es/copyright](https://memorabl.es/copyright) or `hey@memorabl.es`. Use the works to inspire original work: study what they do, then make your own. Never clone or recreate a single piece.
+Memorables curates and credits; it does not own the works. Every result names its creator and links its Memorables page, which links the original post, and an assistant using this server is asked to do the same whenever it shows a work. The server serves small (~540 px) preview stills and curation notes, never full-resolution files, video files or bulk exports, and never uses works to train AI models. Browsing memorabl.es stays free for everyone: paid plans fund the search and collection tools, remote MCP hosting and the Memorables Vault, never the resale of featured works. If a creator corrects a credit or removes a work from Memorables, the change reaches the MCP server within minutes; requests can be sent via [memorabl.es/copyright](https://memorabl.es/copyright) or `hey@memorabl.es`. Use the works to inspire original work: study what they do, then make your own. Never clone or recreate a single piece.
 
 The Vault's code is licensed to the Pro or Studio member for unlimited personal and client projects while subscribed, and stays perpetually licensed for projects built during an active plan. It is not to be resold, shared, or bundled into a kit or a template ([Plus, Pro & Studio terms](https://memorabl.es/pro-terms)).
 
