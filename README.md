@@ -120,9 +120,11 @@ Clients that show MCP prompts (Claude and Cursor list them as commands) offer fo
 
 ## Credit and ethics
 
-Memorables curates and credits; it does not own the works. Every result names its creator and links its Memorables page, which links the original post, and an assistant using this server is asked to do the same whenever it shows a work. The server serves small stills and curation notes, never video files or bulk exports, and a work its creator removes from Memorables leaves the server with it. Use the works to inspire original work: study what they do, then make your own. Never clone or recreate a single piece.
+Memorables curates and credits; it does not own the works. Every result names its creator and links its Memorables page, which links the original post, and an assistant using this server is asked to do the same whenever it shows a work. The server serves small stills and curation notes, never video files or bulk exports, and never uses works to train AI models. If a creator corrects a credit or removes a work from Memorables, it updates or leaves the server with it; requests can be sent via [memorabl.es/copyright](https://memorabl.es/copyright) or `hey@memorabl.es`. Use the works to inspire original work: study what they do, then make your own. Never clone or recreate a single piece.
 
-The Vault's code is licensed to the Pro or Studio member for their own and their clients' projects. It is not to be resold, shared, or bundled into a kit or a template.
+The Vault's code is licensed to the Pro or Studio member for unlimited personal and client projects while subscribed, and stays perpetually licensed for projects built during an active plan. It is not to be resold, shared, or bundled into a kit or a template ([Plus, Pro & Studio terms](https://memorabl.es/pro-terms)).
+
+**Privacy:** Memorables does not store your AI conversations. The MCP server only reads or updates your collections when you ask. It logs which tool was called under a short one-way print of your account, never your name or what you asked, and counts Plus calls and Vault code requests against your plan's allowance. You can disconnect any assistant at any time in your Memorables account under `Settings › MCP` ([Privacy policy](https://memorabl.es/privacy)).
 
 ## Links
 
@@ -130,9 +132,13 @@ The Vault's code is licensed to the Pro or Studio member for their own and their
 - The gallery: [memorabl.es](https://memorabl.es)
 - The Vault, Memorables' interactive web components: [memorabl.es/vault](https://memorabl.es/vault)
 - Plans and prices: [memorabl.es/pricing](https://memorabl.es/pricing)
+- Terms of Service: [memorabl.es/terms](https://memorabl.es/terms)
+- Plus, Pro & Studio Terms (including Vault license): [memorabl.es/pro-terms](https://memorabl.es/pro-terms)
+- Privacy Policy: [memorabl.es/privacy](https://memorabl.es/privacy)
+- Copyright & creator requests: [memorabl.es/copyright](https://memorabl.es/copyright)
 - Official MCP Registry: `es.memorabl/memorables` (manifest in [`server.json`](server.json))
 - Glama: [glama.ai/mcp/connectors/es.memorabl/memorables](https://glama.ai/mcp/connectors/es.memorabl/memorables)
 
 ## License
 
-The files in this repository are released under the [MIT License](LICENSE). The license covers this repository's files only, not the works shown through Memorables, which belong to their creators.
+The files in this repository (`README.md`, `server.json`, `LICENSE`) are released under the [MIT License](LICENSE). The license covers these repository files only: not the works featured on Memorables, which belong to their creators, nor the Memorables Vault component code, which is governed by the commercial license in [memorabl.es/pro-terms](https://memorabl.es/pro-terms).
