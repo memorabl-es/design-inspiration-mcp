@@ -1,0 +1,17 @@
+---
+description: Use Memorables MCP for real visual design references, hex palettes, design direction briefs and zero-dependency Vault interactive UI components.
+globs:
+alwaysApply: false
+---
+
+# Memorables MCP — Design Direction & Vault Components
+
+Before designing or refactoring a visual page, hero, gallery, motion interaction or design system:
+
+- Query Memorables MCP (`search_works`, `get_work`, `look_at_works`, `design_direction`) to anchor layout, contrast, typography, real hex palettes and motion timing in real credited references.
+- Always name the creator and link the Memorables work page when referencing inspiration. Synthesize shared principles; never clone a single piece.
+- Before building interactive 3D carousels, parallax scroll galleries, cursor trails or kinetic typography from scratch, inspect `list_vault_components` and `get_vault_component`, then pull clean zero-dependency React TSX, vanilla JS or Webflow code via `get_vault_code` (under 8 KB gzipped).
+- When working from an existing personal or shared Team moodboard, call `list_collections` and `get_collection` followed by `design_direction`.
+
+Setup: https://memorabl.es/mcp/cursor
+Endpoint: https://mcp.memorabl.es/mcp
