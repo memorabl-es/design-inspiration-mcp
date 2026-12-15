@@ -12,8 +12,9 @@ https://mcp.memorabl.es/mcp
 - **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
 - **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json).
 - **Access:** included with Memorables **Pro** and **Team**, billed yearly or quarterly ([plans and prices](https://memorabl.es/pricing), prices before VAT; no monthly plan). Browsing and unlimited saves on memorabl.es stay free, and MCP access stops automatically if the subscription ends.
-  - **Pro** (€10/month billed yearly, €120/year; or €15/month billed quarterly, €45 every three months): all 17 tools and 4 guided prompts with no monthly cap, up to 12 works per search, reading and writing your collections, `design_direction`, `look_at_works` and Vault component code via `get_vault_code` (20 code requests a day, included with annual Pro; quarterly Pro excludes Vault code).
-  - **Team** (€16/member/month billed yearly, €192/member/year; or €24/member/month billed quarterly, €72/member every three months; from 2 seats): everything in Pro per member, shared team collections readable inside MCP, one commercial Vault license for the whole team, one VAT invoice and 15% off the Shop.
+  - **Pro** (€15/month billed yearly, €180/year; or €20/month billed quarterly, €60 every three months): all 17 tools and 4 guided prompts with no monthly cap, up to 12 works per search, reading and writing your collections, `design_direction`, `look_at_works` and Vault component code via `get_vault_code` (20 code requests a day, included with annual Pro; quarterly Pro excludes Vault code).
+  - **Team** (€20/member/month billed yearly, €240/member/year; or €27/member/month billed quarterly, €81/member every three months; from 2 seats): everything in Pro per member, shared team collections readable inside MCP, one commercial Vault license for the whole team, one VAT invoice and 15% off the Shop.
+  - **Vault Lifetime** (€599 one-time payment, one person) is not an MCP plan: it opens the Vault components' code on memorabl.es only, without the MCP server or `get_vault_code`.
 
 ## Setup by AI client
 
