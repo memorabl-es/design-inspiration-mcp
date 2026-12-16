@@ -1,0 +1,243 @@
+{
+  "generated": "2026-12-15",
+  "serverVersion": "1.2.1",
+  "catalogVersion": "3c72bfab20c794e4",
+  "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
+  "request": {
+    "method": "tools/call",
+    "params": {
+      "name": "list_vault_components",
+      "arguments": {
+        "query": "React 3D carousel"
+      }
+    }
+  },
+  "response": {
+    "structuredContent": {
+      "total": 10,
+      "of": 21,
+      "facets": {
+        "platform": "react",
+        "dimension": "3d"
+      },
+      "words": [
+        "carousel"
+      ],
+      "families": [
+        "editorial-scroll",
+        "kinetic-type",
+        "volumes-and-wheels",
+        "tactile-ui"
+      ],
+      "collections": [
+        {
+          "slug": "3d-carousels",
+          "name": "3D Carousels",
+          "url": "https://memorabl.es/vault/3d-carousels"
+        },
+        {
+          "slug": "scroll-galleries",
+          "name": "Scroll Galleries",
+          "url": "https://memorabl.es/vault/scroll-galleries"
+        },
+        {
+          "slug": "cursor-and-type-effects",
+          "name": "Cursor & Type Effects",
+          "url": "https://memorabl.es/vault/cursor-and-type-effects"
+        }
+      ],
+      "components": [
+        {
+          "slug": "bend-rail",
+          "name": "Bend Rail",
+          "family": "editorial-scroll",
+          "collection": "3d-carousels",
+          "kind": "Curved Image Carousel Component",
+          "lead": "An endless image rail that bends into an arc with its own speed and lies flat again at rest.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "6.58 KB gzipped",
+          "gzipBytes": 6739,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/bend-rail"
+        },
+        {
+          "slug": "cover-flow",
+          "name": "Cover Flow",
+          "family": "editorial-scroll",
+          "collection": "3d-carousels",
+          "kind": "3D Image Carousel Component",
+          "lead": "A 3D image carousel: one photo faces you, the others stand on edge and lean with speed.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "6.82 KB gzipped",
+          "gzipBytes": 6985,
+          "freeOnWebsite": false,
+          "controls_count": 9,
+          "url": "https://memorabl.es/vault/cover-flow"
+        },
+        {
+          "slug": "globe",
+          "name": "Globe",
+          "family": "volumes-and-wheels",
+          "collection": "3d-carousels",
+          "kind": "3D Photo Sphere Gallery Component",
+          "lead": "Images wound round a 3D globe you spin, tilt and throw, the far ones fading into the page.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "8.06 KB gzipped",
+          "gzipBytes": 8253,
+          "freeOnWebsite": false,
+          "controls_count": 9,
+          "url": "https://memorabl.es/vault/globe"
+        },
+        {
+          "slug": "orbit",
+          "name": "Orbit",
+          "family": "volumes-and-wheels",
+          "collection": "3d-carousels",
+          "kind": "3D Ring Image Carousel Component",
+          "lead": "Images standing in 3D rings you spin and tilt, each ring turning against the one above.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "7.48 KB gzipped",
+          "gzipBytes": 7664,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/orbit"
+        },
+        {
+          "slug": "coil",
+          "name": "Coil",
+          "family": "volumes-and-wheels",
+          "collection": "3d-carousels",
+          "kind": "3D Ribbon Image Gallery Component",
+          "lead": "A ribbon of images winding down a 3D column you spin and tilt, turning like a screw.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "7.70 KB gzipped",
+          "gzipBytes": 7882,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/coil"
+        },
+        {
+          "slug": "wheel",
+          "name": "Wheel",
+          "family": "volumes-and-wheels",
+          "collection": "3d-carousels",
+          "kind": "Rotating Image Wheel Component",
+          "lead": "Images lying flat in a ring round a centre, seen from above and turning, or standing to face you.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "7.59 KB gzipped",
+          "gzipBytes": 7769,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/wheel"
+        },
+        {
+          "slug": "arc",
+          "name": "Arc",
+          "family": "editorial-scroll",
+          "collection": "3d-carousels",
+          "kind": "Arched Image Carousel Component",
+          "lead": "An endless arched carousel of photos that flexes and squashes with momentum, snaps to centre and expands smoothly on click.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "6.37 KB gzipped",
+          "gzipBytes": 6521,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/arc"
+        },
+        {
+          "slug": "helix",
+          "name": "Helix",
+          "family": "editorial-scroll",
+          "collection": "scroll-galleries",
+          "kind": "3D Spiral Scroll Gallery Component",
+          "lead": "Images on a 3D spiral staircase you climb by scroll or drag, stretching like a spring with speed.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "6.80 KB gzipped",
+          "gzipBytes": 6963,
+          "freeOnWebsite": false,
+          "controls_count": 9,
+          "url": "https://memorabl.es/vault/helix"
+        },
+        {
+          "slug": "barrel-feed",
+          "name": "Barrel Feed",
+          "family": "editorial-scroll",
+          "collection": "scroll-galleries",
+          "kind": "Curved Scroll Gallery Component",
+          "lead": "A vertical image feed that curves onto a barrel as it scrolls and lies flat again at rest.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "6.58 KB gzipped",
+          "gzipBytes": 6736,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/barrel-feed"
+        },
+        {
+          "slug": "oblique",
+          "name": "Oblique",
+          "family": "editorial-scroll",
+          "collection": "scroll-galleries",
+          "kind": "3D Angled Scroll Gallery Component",
+          "lead": "An angled 3D wall of alternating counter-scrolling photo columns framed by live camera pitch, yaw, roll and edge vignette.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "fileSize": "5.03 KB gzipped",
+          "gzipBytes": 5153,
+          "freeOnWebsite": false,
+          "controls_count": 9,
+          "url": "https://memorabl.es/vault/oblique"
+        }
+      ]
+    }
+  }
+}

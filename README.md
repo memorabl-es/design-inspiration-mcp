@@ -1,20 +1,6 @@
-# Design Inspiration MCP — Memorables
+# Design MCP Server — Memorables
 
-Memorables MCP is a remote design inspiration MCP server for Claude, Claude Code, Cursor, ChatGPT, Codex and other MCP clients. It reads the hand-picked works of [Memorables](https://memorabl.es) (web, interface, motion, 3D, experimental, branding, typography, illustration and product design), each credited to its creator, linked to its original post and tagged with 14 canonical colors and the real hex palette extracted from its image. It also opens the [Memorables Vault](https://memorabl.es/vault): interactive web components for vanilla JavaScript, React and Webflow, each under 8 KB gzipped with zero dependencies. It is built for designers, art directors, design engineers and teams who want real visual references, shared moodboards and a concrete design direction to build from, without leaving the assistant they already work in.
-
-## Endpoint
-
-```
-https://mcp.memorabl.es/mcp
-```
-
-- **Transport:** remote, Streamable HTTP. Nothing to install, no API key.
-- **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
-- **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json).
-- **Access:** included with Memorables **Pro** and **Team**, billed yearly or quarterly ([plans and prices](https://memorabl.es/pricing), prices before VAT; no monthly plan). Browsing and unlimited saves on memorabl.es stay free, and MCP access stops automatically if the subscription ends.
-  - **Pro** (€15/month billed yearly, €180/year; or €20/month billed quarterly, €60 every three months): all 17 tools and 4 guided prompts with no monthly cap, up to 12 works per search, reading and writing your collections, `design_direction`, `look_at_works` and Vault component code via `get_vault_code` (20 code requests a day, included with annual Pro; quarterly Pro excludes Vault code).
-  - **Team** (€20/member/month billed yearly, €240/member/year; or €27/member/month billed quarterly, €81/member every three months; from 2 seats): everything in Pro per member, shared team collections readable inside MCP, one commercial Vault license for the whole team, one VAT invoice and 15% off the Shop.
-  - **Vault Lifetime** (€599 one-time payment, one person) is not an MCP plan: it opens the Vault components' code on memorabl.es only, without the MCP server or `get_vault_code`.
+Give your AI real design taste. Memorables MCP is a remote Design MCP server for Claude, Claude Code, Cursor, ChatGPT, Codex and other MCP clients. It reads the hand-picked works of [Memorables](https://memorabl.es) (web, interface, motion, 3D, experimental, branding, typography, illustration and product design), each credited to its creator, linked to its original post and tagged with 14 canonical colors and the real hex palette extracted from its image. It also opens the [Memorables Vault](https://memorabl.es/vault): interactive web components for vanilla JavaScript, React and Webflow, each tuned in a live studio, exported as clean code with your settings written in, and tested on desktop and phone; each component's page says what it weighs and what it needs. It is built for designers, art directors, design engineers and teams who want real visual references, shared moodboards and a concrete design direction to build from, without leaving the assistant they already work in.
 
 ## Setup by AI client
 
@@ -82,9 +68,30 @@ Or add the address in the MCP servers of the Codex app. Codex asks you to sign i
 - **Grok:** open Connectors, add a custom connector and paste the address.
 - **Any other client** supporting remote Streamable HTTP MCP servers (including Raycast): add `https://mcp.memorabl.es/mcp` and sign in via OAuth 2.0.
 
-## Ready-to-drop agent rules
+## Endpoint
 
-Drop one of the rule files from [`rules/`](rules/) into your repository so your AI coding agent checks real design references and Vault components before scaffolding UI:
+```
+https://mcp.memorabl.es/mcp
+```
+
+- **Transport:** remote, Streamable HTTP. Nothing to install, no API key.
+- **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
+- **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json), and machine-readable Markdown guide at [`https://memorabl.es/mcp.md`](https://memorabl.es/mcp.md).
+- **Version:** 1.2.1 (17 tools, 4 guided prompts, 3 resources).
+- **Access:** archive tools, collections, guided prompts and resources are included with Memorables **Pro** and **Team**, billed yearly or quarterly ([plans and prices](https://memorabl.es/pricing), prices before VAT; no monthly plan). Any Memorables account can sign in and list what the server offers, but Free and Plus accounts are refused at every tool, prompt and resource, with the one-click way to Pro. Vault component code (`get_vault_code`) needs **annual Pro** or **Team** (yearly or quarterly) — Fling included: Fling is free on the website with a Memorables account, never through MCP. Browsing and unlimited saves on memorabl.es stay free, and MCP access stops automatically if the subscription ends.
+  - **Pro** (€15/month billed yearly, €180/year; or €20/month billed quarterly, €60 every three months): archive search, visual inspection (`look_at_works`), `design_direction`, collections, Vault catalog browsing and guided prompts with no monthly cap (up to 12 works per search); Vault component code via `get_vault_code` (20 code requests a day) is included with annual Pro only (quarterly Pro excludes Vault code).
+  - **Team** (€20/member/month billed yearly, €240/member/year; or €27/member/month billed quarterly, €81/member every three months; from 2 seats): everything in Pro per member, shared team collections readable inside MCP, one commercial Vault license for the whole team, one VAT invoice and 15% off the Shop.
+  - **Vault Lifetime** (€599 one-time payment, one person) is not an MCP plan: it opens the Vault components' code on memorabl.es only, without the MCP server or `get_vault_code`.
+
+## Ready-to-drop agent rules & skill
+
+Install the agent skill directly across supported coding agents (Claude Code, Cursor, Codex, Antigravity):
+
+```sh
+npx skills add memorabl-es/design-inspiration-mcp --skill memorables-design-inspiration
+```
+
+Or drop one of the rule files from [`rules/`](rules/) into your repository so your AI coding agent checks real design references and Vault components before scaffolding UI:
 
 - [`rules/CLAUDE.md`](rules/CLAUDE.md) — for Claude Code projects
 - [`rules/cursor-memorables.mdc`](rules/cursor-memorables.mdc) — drop into `.cursor/rules/memorables.mdc`
@@ -96,9 +103,9 @@ Drop one of the rule files from [`rules/`](rules/) into your repository so your 
 | --- | --- | --- |
 | `search_works` | Searches the archive by what works show or are about, or by creator or studio; a broader term finds narrower ones ("webgl" finds Three.js works). Filters by dominant color measured from each work's palette: one of 14 canonical colors (`red`, `coral`, `orange`, `yellow`, `green`, `teal`, `blue`, `purple`, `pink`, `brown`, `beige`, `white`, `grey`, `black`) or a hex value. When nothing matches exactly, the closest related works come back instead. Up to 12 works, best first, each with its creator, caption, a still and its page. | `query`, `category`, `tool`, `technique`, `style`, `format`, `color`, `kind` (`video` or `image`), `sort` (`relevant` or `newest`), `limit` |
 | `get_work` | Everything about one work: creator and their page, category, caption, context, a written description of its picture or motion, its canonical `colors` and real hex `palette`, tags grouped by family, date, original post and a still. | `work` (page URL or slug) |
-| `list_categories` | The nine categories, with how many works each holds and its page. | none |
+| `list_categories` | The categories, with how many works each holds and its page. | none |
 | `list_topics` | The topic pages (UI animation, kinetic typography, logo animation, glassmorphism, WebGL, AI interfaces…): themes that cut across categories, with their counts and pages. | none |
-| `get_topic` | One topic: what it is about and its works, newest first. | `topic` (slug, name or page), `limit`, `offset` |
+| `get_topic` | One topic: what it is about and its works. By default (`scope: "page"`) exactly the works its page on memorabl.es shows, in the page's order, with the page's address and the hash of its selection (`selectionHash`); `scope: "archive"` gives every work the topic holds, newest first. Contradictory requests (a page's address with another `page`, or with the archive) are refused. | `topic` (slug, name or page), `scope`, `page`, `limit`, `offset` |
 | `get_creator` | A designer, studio or brand: their page, website and works, newest first. | `creator` (name, former name, id or page), `limit` |
 | `similar_works` | Works that look like, or share the theme of, the works given, as "More like this" does on a work's page; or works in the spirit of one of your collections that are not in it yet. Closest first. | `works` (1 to 5) or `collection`, `limit` |
 | `look_at_works` | Returns small (~540 px) preview stills of up to four works, each paired with its creator credit and Memorables page link, so the assistant can judge color, mood, composition and style without fetching full-resolution assets or videos. | `works` (1 to 4) |
@@ -108,13 +115,25 @@ Drop one of the rule files from [`rules/`](rules/) into your repository so your 
 | `create_collection` | Creates a collection in your account, public unless you ask for a private one. | `name`, `description`, `private` |
 | `add_to_collection` | Adds up to 20 works at the top of one of your collections; a work already there is left as it is. | `collection`, `works` (1 to 20) |
 | `remove_from_collection` | Takes up to 20 works out of one of your collections. The works stay on Memorables; the collection itself is never deleted. | `collection`, `works` (1 to 20) |
-| `list_vault_components` | The interactive components of the Memorables Vault (3D galleries, carousels, scroll effects, cursor trails, type in motion), each with what it is, where it runs and what it weighs gzipped. Narrow by family or by words such as "carousel", "globe" or "parallax". | `family`, `query` |
+| `list_vault_components` | The interactive components of the Memorables Vault (3D galleries, carousels, scroll effects, cursor trails, type in motion), each with what it is, where it runs, what it weighs gzipped, its collection, 2D or 3D, and whether it is free on the website. Ask in plain words ("React 3D carousel", "Fling", "free", "at most 8 KB") or narrow by facets. | `query`, `family`, `collection`, `platform`, `dimension`, `free`, `max_gzip_bytes` |
 | `get_vault_component` | One Vault component in full: when to use it, where it runs (vanilla JavaScript, React, Webflow), its weight, its settings with their ranges, its topics and its page. | `component` (slug, name or page) |
-| `get_vault_code` | The code of one Vault component in one format (React TSX by default, vanilla JavaScript or Webflow), with the theme and settings you ask for written into it, and the steps to install it. Included with annual Pro and all Team plans (up to 20 requests a day). | `component`, `format`, `theme` (`dark` or `light`), `values`, `text` |
+| `get_vault_code` | The code of one Vault component in one format (React TSX by default, vanilla JavaScript or Webflow), with the theme and settings you ask for written into it, and the steps to install it. Included with annual Pro and Team plans, not quarterly Pro, Fling included (up to 20 requests a day). | `component`, `format`, `theme` (`dark` or `light`), `values`, `text` |
 
 Fourteen tools only read. `create_collection`, `add_to_collection` and `remove_from_collection` change your collections, and only when you ask. The server cannot rename or delete a collection, and it cannot touch your account.
 
 Works are named by their Memorables page (`https://memorabl.es/work/...`) or the slug that ends it. A search or list returns up to 12 works at a time: enough to choose from cleanly.
+
+### Resources
+
+Clients that read MCP resources can attach these read-only documents as context (Pro and Team, like every tool):
+
+| Resource | What it holds |
+| --- | --- |
+| `memorables://catalog/summary` | The catalogue in numbers: works (videos and images), creators, categories with their pages, topics, Vault components and collections, the server's and the catalogue's versions. |
+| `memorables://topics` | Every topic page: its address, how many works it holds, its pages as built and the hash of each page's selection. |
+| `memorables://vault/catalog` | The Vault's components and its three collections with their public facets (platforms, weight, 2D or 3D, how each is driven, free on the website) and the license. No code. |
+
+Example answers, generated from the live catalogue and dated, are in [`examples/`](examples/): [`get-topic.json`](examples/get-topic.json), [`get-work.json`](examples/get-work.json), [`list-vault-components.json`](examples/list-vault-components.json). An agent skill describing the whole workflow is in [`SKILL.md`](SKILL.md).
 
 ### Guided prompts
 
@@ -146,7 +165,7 @@ The Vault's code is licensed to the Pro or Team member for unlimited personal an
 
 ## Links
 
-- Documentation and connection: [memorabl.es/mcp](https://memorabl.es/mcp)
+- Documentation and connection: [memorabl.es/mcp](https://memorabl.es/mcp) · Agent Markdown guide: [memorabl.es/mcp.md](https://memorabl.es/mcp.md)
 - Setup guides: [Cursor](https://memorabl.es/mcp/cursor) · [Claude Code](https://memorabl.es/mcp/claude-code) · [Claude](https://memorabl.es/mcp/claude) · [ChatGPT](https://memorabl.es/mcp/chatgpt) · [Codex](https://memorabl.es/mcp/codex)
 - The gallery: [memorabl.es](https://memorabl.es)
 - The Vault (interactive web components): [memorabl.es/vault](https://memorabl.es/vault) · [React](https://memorabl.es/vault/react-components) · [Webflow](https://memorabl.es/vault/webflow-components) · [AI coding](https://memorabl.es/vault/ai-components)
@@ -161,4 +180,4 @@ The Vault's code is licensed to the Pro or Team member for unlimited personal an
 
 ## License
 
-The files in this repository (`README.md`, `server.json`, `rules/*`, `LICENSE`) are released under the [MIT License](LICENSE). The license covers these repository files only: not the works featured on Memorables, which belong to their creators, nor the Memorables Vault component code, which is governed by the commercial license in [memorabl.es/pro-terms](https://memorabl.es/pro-terms).
+The files in this repository (`README.md`, `SKILL.md`, `server.json`, `rules/*`, `examples/*`, `LICENSE`) are released under the [MIT License](LICENSE). The license covers these repository files only: not the works featured on Memorables, which belong to their creators, nor the Memorables Vault component code, which is governed by the commercial license in [memorabl.es/pro-terms](https://memorabl.es/pro-terms).

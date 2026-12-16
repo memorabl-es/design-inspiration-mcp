@@ -1,0 +1,85 @@
+{
+  "generated": "2026-12-15",
+  "serverVersion": "1.2.1",
+  "catalogVersion": "3c72bfab20c794e4",
+  "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
+  "request": {
+    "method": "tools/call",
+    "params": {
+      "name": "get_topic",
+      "arguments": {
+        "topic": "best-logos-2026",
+        "limit": 3
+      }
+    }
+  },
+  "response": {
+    "structuredContent": {
+      "slug": "best-logos-2026",
+      "name": "Logos of 2026",
+      "about": "A logo is the smallest sign a brand owns: a symbol, a wordmark or both, drawn to be recognized at any size. The strongest logos rest on one simple idea that still reads when animated, rendered in 3D or printed in one color. Those shared in 2026 show marks drawn on visible construction grids and bezier curves, symbols in glass, chrome and brushed metal, logos that answer the cursor and generative marks that never settle on one form. Raison Logo by Anagram fans open a half sunburst of rays like an idea dawning. In piqy Food Logo by Fabian Arbor, the P symbol is cut from a new food at every beat, salmon, egg, sushi or toast, while the wordmark stays still. Born Logo Animation by s.engineering opens a silhouette hand to let the serif letter of its logo appear. They come from bank and software rebrands, young AI and fintech startups and studios’ own identities, by studios and designers such as Anagram, Pentagram, Motto, Studio Offgrid, s.engineering, Vadim Carazan and Ke Li.",
+      "pageCount": 1,
+      "archiveTotal": 109,
+      "catalogVersion": "3c72bfab20c794e4",
+      "scope": "page",
+      "page": 1,
+      "total": 40,
+      "offset": 0,
+      "url": "https://memorabl.es/inspiration/best-logos-2026",
+      "selectionHash": "88a046301768db033a77f1bba26a864be1205f038a40385598de4b56c7a8ad01",
+      "works": [
+        {
+          "title": "One Design Footer",
+          "creator": "Alex Marin",
+          "category": "Web",
+          "caption": "An interactive website footer for One Design, a set of everyday design tools that run in the browser, where the cursor becomes a soap bubble that magnifies and bends the wordmark.",
+          "url": "https://memorabl.es/work/one-design-footer",
+          "image": "https://media.memorabl.es/works/one-design-footer-540.webp",
+          "kind": "video",
+          "tags": [
+            "footer",
+            "website",
+            "cursor effect",
+            "liquid glass",
+            "refraction",
+            "bubbles"
+          ]
+        },
+        {
+          "title": "Bitstack Wordmark",
+          "creator": "Anagram",
+          "category": "Branding",
+          "caption": "A wordmark animation for Bitstack, the bitcoin savings app, that walks through its letters as vector outlines and anchor points before they close into the finished logotype of its rebrand.",
+          "url": "https://memorabl.es/work/bitstack-wordmark",
+          "image": "https://media.memorabl.es/works/bitstack-wordmark-540.webp",
+          "kind": "video",
+          "tags": [
+            "logo animation",
+            "wordmark",
+            "bezier curves",
+            "brand motion",
+            "visual identity",
+            "rebrand"
+          ]
+        },
+        {
+          "title": "Sesh Graphic Identity",
+          "creator": "Brijan Powell",
+          "category": "Branding",
+          "caption": "A logo animation for Sesh, a music-focused tech brand, where the bold wordmark thins into bars like a level meter, then folds into its symbol, an S shaped like a music note.",
+          "url": "https://memorabl.es/work/sesh-graphic-identity",
+          "image": "https://media.memorabl.es/works/sesh-graphic-identity-540.webp",
+          "kind": "video",
+          "tags": [
+            "logo animation",
+            "wordmark",
+            "logo",
+            "visual identity",
+            "morphing",
+            "music"
+          ]
+        }
+      ]
+    }
+  }
+}
