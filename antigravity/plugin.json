@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "memorables",
+  "displayName": "Memorables",
+  "version": "1.2.1",
+  "description": "Credited design references, real hex palettes, design direction briefs and Memorables Vault web components, right inside your coding agent.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find dark landing pages built with WebGL on Memorables and turn the four strongest into a design direction",
+    "Build a moodboard of kinetic typography references with their creators and hex palettes",
+    "Add a Memorables Vault 3D carousel in React to this page, tuned to our brand colors"
+  ],
+  "author": {
+    "name": "Memorables",
+    "url": "https://memorabl.es"
+  },
+  "homepage": "https://memorabl.es/mcp",
+  "repository": "https://github.com/memorabl-es/design-inspiration-mcp",
+  "license": "MIT",
+  "keywords": ["design", "design-inspiration", "art-direction", "moodboard", "color-palette", "web-components", "ui-design", "motion-design", "mcp"]
+}
