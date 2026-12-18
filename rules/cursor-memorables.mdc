@@ -1,14 +1,14 @@
 ---
-description: Use Memorables MCP for real visual design references, hex palettes, design direction briefs and tested Vault interactive UI components.
+description: Use Memorables MCP for curated, credited design references, design direction briefs and interactive components for React, JavaScript and Webflow.
 globs:
 alwaysApply: false
 ---
 
-# Memorables MCP — Design Direction & Vault Components
+# Design inspiration & interactive components (Memorables MCP)
 
 Setup: https://memorabl.es/mcp/cursor (Add to Cursor, or `.cursor/mcp.json`: `{"mcpServers":{"memorables":{"url":"https://mcp.memorabl.es/mcp"}}}`)
 Endpoint: https://mcp.memorabl.es/mcp
-Memorables Pro and Team include every tool, prompt and resource, including Vault code (`get_vault_code`), whether billed yearly or quarterly.
+Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed yearly or quarterly.
 
 Before designing or refactoring a visual page, hero, gallery, motion interaction or design system:
 

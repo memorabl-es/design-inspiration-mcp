@@ -1,8 +1,8 @@
-## Visual design & interactive components (Memorables MCP)
+## Design inspiration & interactive components (Memorables MCP)
 
 Setup (Codex): `codex mcp add memorables --url https://mcp.memorabl.es/mcp`
 Guide: https://memorabl.es/mcp/codex
-Memorables Pro and Team include every tool, prompt and resource, including Vault code (`get_vault_code`), whether billed yearly or quarterly.
+Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed yearly or quarterly.
 
 For UI design, landing pages, design systems or motion work in this repository:
 
