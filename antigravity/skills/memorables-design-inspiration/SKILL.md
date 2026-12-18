@@ -1,0 +1,42 @@
+---
+name: memorables-design-inspiration
+description: Ground UI, landing page, motion and brand work in real, credited design references from Memorables (memorabl.es), turn them into a design direction with real hex palettes, and pull tuned interactive components (3D carousels, scroll galleries, cursor and type effects) from the Memorables Vault in React, vanilla JavaScript or Webflow, through the Memorables MCP server. Use when designing or coding a page, hero, gallery, interaction or design system, when asked for visual references, a moodboard or an art direction brief, or when a complex interactive component would otherwise be written from scratch.
+---
+
+# Memorables — design inspiration and Vault components (MCP 1.2.1)
+
+## 1. The server is already connected
+
+This plugin bundles the Memorables MCP server (`https://mcp.memorabl.es/mcp`, Streamable HTTP, OAuth 2.0). The first time a tool runs, Antigravity opens Memorables in the browser: sign in if asked, then choose Connect. Nothing else to install, no API key.
+
+Every tool, prompt and resource, including `get_vault_code`, requires Memorables **Pro** or **Team** on either billing cycle. Free and Plus accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
+
+## 2. Find references
+
+1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`. If `total` is zero, label any `related_works` as suggestions. Check `match.unconfirmed` and the work itself before making claims.
+2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `selectionHash`), or its whole archive (`scope: "archive"`). 12 works per call; page with `offset`.
+3. `get_work`, `get_creator`, `similar_works` — one work in full, a creator's works, works that look alike.
+4. `look_at_works` — up to 4 stills, only when the look itself must be judged.
+
+## 3. Turn them into a direction
+
+- `design_direction` on 1 to 8 works or a collection: shared grammar (tools, techniques, styles, formats, colors, subjects), real hex palette, how each looks and moves, credited creators, works close to them all.
+- Prompts: `build_moodboard`, `art_direction_brief`, `expand_collection`.
+- Use the direction to inspire original work; never recreate or clone a single piece.
+
+## 4. Use a Vault component instead of writing one from scratch
+
+1. `list_vault_components` — ask as a person would ("React 3D carousel", "Fling", "free", "at most 8 KB", "WebGL" is read as 3D) or by facets: `family`, `collection` (`3d-carousels`, `scroll-galleries`, `cursor-and-type-effects`), `platform`, `dimension` (`2d`/`3d`), `renderer`, `dependency`, `free`, `max_gzip_bytes`, `limit`, `offset`.
+2. `get_vault_component` — what it is, its weight, its platforms, how it is driven, its settings and ranges.
+3. `get_vault_code` — one format per call (`react`, `vanilla`, `webflow`), `theme`, `values`, `text`; follow its `integration_notes`. Or the `add_vault_component` prompt.
+
+The code is licensed to the member for their own and their clients' projects: never republish it as a kit or a template.
+
+## 5. Context resources
+
+`memorables://catalog/summary`, `memorables://topics`, `memorables://vault/catalog` — read-only JSON (Pro and Team).
+
+## Always
+
+- Name the creator and link the Memorables page (`url`) of every work shown or used.
+- Change a member's collections only when asked (`create_collection`, `add_to_collection`, `remove_from_collection`), and say what was done with the collection's page.
