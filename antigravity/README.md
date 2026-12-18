@@ -1,6 +1,6 @@
 # Memorables for Antigravity
 
-Memorables is a hand-picked archive of memorable design on the internet: websites, interfaces, motion, 3D, experimental work, branding, typography, illustration and product design. Every piece is credited to the people who made it and linked to where it was first shared.
+The best curated design inspiration, hand-picked from across the internet and credited to its creators, plus interactive components for React, JavaScript and Webflow.
 
 This plugin brings the archive and the Memorables Vault into Antigravity:
 

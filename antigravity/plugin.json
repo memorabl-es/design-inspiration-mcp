@@ -3,7 +3,7 @@
   "name": "memorables",
   "displayName": "Memorables",
   "version": "1.2.1",
-  "description": "Credited design references, real hex palettes, design direction briefs and Memorables Vault web components, right inside your coding agent.",
+  "description": "The best curated design inspiration, hand-picked and credited to its creators, plus interactive components for React, JavaScript and Webflow.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Find dark landing pages built with WebGL on Memorables and turn the four strongest into a design direction",
@@ -17,5 +17,15 @@
   "homepage": "https://memorabl.es/mcp",
   "repository": "https://github.com/memorabl-es/design-inspiration-mcp",
   "license": "MIT",
-  "keywords": ["design", "design-inspiration", "art-direction", "moodboard", "color-palette", "web-components", "ui-design", "motion-design", "mcp"]
+  "keywords": [
+    "design",
+    "design-inspiration",
+    "art-direction",
+    "moodboard",
+    "color-palette",
+    "web-components",
+    "ui-design",
+    "motion-design",
+    "mcp"
+  ]
 }
