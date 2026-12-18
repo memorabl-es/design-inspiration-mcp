@@ -93,7 +93,7 @@ https://mcp.memorabl.es/mcp
 - **Transport:** remote, Streamable HTTP. Nothing to install, no API key.
 - **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
 - **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json), and machine-readable Markdown guide at [`https://memorabl.es/mcp.md`](https://memorabl.es/mcp.md).
-- **Version:** 1.2.1 (17 tools, 4 guided prompts, 3 resources).
+- **Version:** 1.3.0 (17 tools, 4 guided prompts, 3 resources).
 - **Access** · Every tool, prompt and resource, including `get_vault_code`, is included with **Pro** and **Team** on both billing cycles. Any account can sign in to see the available tools. Calling them requires an active subscription to one of these plans.
   - **Pro** costs €180 a year or €75 a quarter for one person.
   - **Team** costs €240 a year or €90 a quarter per seat, starting at two seats. Each member can use MCP and the Vault and read shared team collections.

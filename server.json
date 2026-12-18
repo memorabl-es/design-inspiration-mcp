@@ -3,7 +3,7 @@
   "name": "es.memorabl/memorables",
   "title": "Memorables",
   "description": "Design MCP server for art direction, credited references, hex palettes and interactive UI code.",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "websiteUrl": "https://memorabl.es/mcp",
   "repository": {
     "url": "https://github.com/memorabl-es/design-inspiration-mcp",

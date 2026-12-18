@@ -3,7 +3,7 @@ name: memorables-design-inspiration
 description: Ground UI, landing page, motion and brand work in real, credited design references from Memorables (memorabl.es), turn them into a design direction with real hex palettes, and pull tuned interactive components (3D carousels, scroll galleries, cursor and type effects) from the Memorables Vault in React, vanilla JavaScript or Webflow, through the Memorables MCP server. Use when designing or coding a page, hero, gallery, interaction or design system, when asked for visual references, a moodboard or an art direction brief, or when a complex interactive component would otherwise be written from scratch.
 ---
 
-# Memorables — design inspiration and Vault components (MCP 1.2.1)
+# Memorables — design inspiration and interactive components (MCP 1.3.0)
 
 ## 1. Connect the server first
 
