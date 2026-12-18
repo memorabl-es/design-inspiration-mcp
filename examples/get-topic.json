@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-18",
   "serverVersion": "1.2.1",
-  "catalogVersion": "3c72bfab20c794e4",
-  "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
+  "catalogVersion": "07b624e3ecc86029",
+  "note": "Offline example generated with the Memorables MCP tools and in-memory transport. Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
     "params": {
@@ -19,14 +19,14 @@
       "name": "Logos of 2026",
       "about": "A logo is the smallest sign a brand owns: a symbol, a wordmark or both, drawn to be recognized at any size. The strongest logos rest on one simple idea that still reads when animated, rendered in 3D or printed in one color. Those shared in 2026 show marks drawn on visible construction grids and bezier curves, symbols in glass, chrome and brushed metal, logos that answer the cursor and generative marks that never settle on one form. Raison Logo by Anagram fans open a half sunburst of rays like an idea dawning. In piqy Food Logo by Fabian Arbor, the P symbol is cut from a new food at every beat, salmon, egg, sushi or toast, while the wordmark stays still. Born Logo Animation by s.engineering opens a silhouette hand to let the serif letter of its logo appear. They come from bank and software rebrands, young AI and fintech startups and studios’ own identities, by studios and designers such as Anagram, Pentagram, Motto, Studio Offgrid, s.engineering, Vadim Carazan and Ke Li.",
       "pageCount": 1,
-      "archiveTotal": 109,
-      "catalogVersion": "3c72bfab20c794e4",
+      "archiveTotal": 116,
+      "catalogVersion": "07b624e3ecc86029",
       "scope": "page",
       "page": 1,
       "total": 40,
       "offset": 0,
       "url": "https://memorabl.es/inspiration/best-logos-2026",
-      "selectionHash": "88a046301768db033a77f1bba26a864be1205f038a40385598de4b56c7a8ad01",
+      "selectionHash": "bfce7742b3f5cae37683522c77db10dfa2c5ac96fe11de77774ffce905ec70ac",
       "works": [
         {
           "title": "One Design Footer",

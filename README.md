@@ -78,10 +78,20 @@ https://mcp.memorabl.es/mcp
 - **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
 - **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json), and machine-readable Markdown guide at [`https://memorabl.es/mcp.md`](https://memorabl.es/mcp.md).
 - **Version:** 1.2.1 (17 tools, 4 guided prompts, 3 resources).
-- **Access:** archive tools, collections, guided prompts and resources are included with Memorables **Pro** and **Team**, billed yearly or quarterly ([plans and prices](https://memorabl.es/pricing), prices before VAT; no monthly plan). Any Memorables account can sign in and list what the server offers, but Free and Plus accounts are refused at every tool, prompt and resource, with the one-click way to Pro. Vault component code (`get_vault_code`) needs **annual Pro** or **Team** (yearly or quarterly) — Fling included: Fling is free on the website with a Memorables account, never through MCP. Browsing and unlimited saves on memorabl.es stay free, and MCP access stops automatically if the subscription ends.
-  - **Pro** (€15/month billed yearly, €180/year; or €20/month billed quarterly, €60 every three months): archive search, visual inspection (`look_at_works`), `design_direction`, collections, Vault catalog browsing and guided prompts with no monthly cap (up to 12 works per search); Vault component code via `get_vault_code` (20 code requests a day) is included with annual Pro only (quarterly Pro excludes Vault code).
-  - **Team** (€20/member/month billed yearly, €240/member/year; or €27/member/month billed quarterly, €81/member every three months; from 2 seats): everything in Pro per member, shared team collections readable inside MCP, one commercial Vault license for the whole team, one VAT invoice and 15% off the Shop.
-  - **Vault Lifetime** (€599 one-time payment, one person) is not an MCP plan: it opens the Vault components' code on memorabl.es only, without the MCP server or `get_vault_code`.
+- **Access** · Every tool, prompt and resource, including `get_vault_code`, is included with **Pro** and **Team** on both billing cycles. Any account can sign in to see the available tools. Calling them requires an active subscription to one of these plans.
+  - **Pro** costs €180 a year or €75 a quarter for one person.
+  - **Team** costs €240 a year or €90 a quarter per seat, starting at two seats. Each member can use MCP and the Vault and read shared team collections.
+  - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. Browsing the archive is free. A free account includes 50 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team.
+
+## Finding an interaction
+
+For cursor-responsive typography on a minimal white website, call `search_works` with these arguments.
+
+```json
+{"query":"typography that reacts to the cursor","category":"Web","style":"minimal","color":"white","kind":"video","limit":5}
+```
+
+If `total` is zero, check `related_works` for suggestions. Read the match evidence before describing what the work does. Treat `hints` as possibilities and `unconfirmed` as details still to verify. For example, open [Gooey Title by Dwayne](https://memorabl.es/work/gooey-title) to see how the cursor merges with the letters. Use `get_work` for the credit and description, then watch the linked piece to check the timing.
 
 ## Ready-to-drop agent rules & skill
 
@@ -101,7 +111,7 @@ Or drop one of the rule files from [`rules/`](rules/) into your repository so yo
 
 | Tool | What it does | Main inputs |
 | --- | --- | --- |
-| `search_works` | Searches the archive by what works show or are about, or by creator or studio; a broader term finds narrower ones ("webgl" finds Three.js works). Filters by dominant color measured from each work's palette: one of 14 canonical colors (`red`, `coral`, `orange`, `yellow`, `green`, `teal`, `blue`, `purple`, `pink`, `brown`, `beige`, `white`, `grey`, `black`) or a hex value. When nothing matches exactly, the closest related works come back instead. Up to 12 works, best first, each with its creator, caption, a still and its page. | `query`, `category`, `tool`, `technique`, `style`, `format`, `color`, `kind` (`video` or `image`), `sort` (`relevant` or `newest`), `limit` |
+| `search_works` | Searches the archive by what works show or are about, or by creator or studio; a broader term finds narrower ones ("webgl" finds Three.js works). Filters by dominant color measured from each work's palette: one of 14 canonical colors (`red`, `coral`, `orange`, `yellow`, `green`, `teal`, `blue`, `purple`, `pink`, `brown`, `beige`, `white`, `grey`, `black`) or a hex value. If there are no exact matches, suggestions may appear in `related_works` while `works` stays empty. Up to 12 works, best first, each with its creator, caption, a still and its page. | `query`, `category`, `tool`, `technique`, `style`, `format`, `color`, `kind` (`video` or `image`), `sort` (`relevant` or `newest`), `limit` |
 | `get_work` | Everything about one work: creator and their page, category, caption, context, a written description of its picture or motion, its canonical `colors` and real hex `palette`, tags grouped by family, date, original post and a still. | `work` (page URL or slug) |
 | `list_categories` | The categories, with how many works each holds and its page. | none |
 | `list_topics` | The topic pages (UI animation, kinetic typography, logo animation, glassmorphism, WebGL, AI interfaces…): themes that cut across categories, with their counts and pages. | none |
@@ -115,9 +125,9 @@ Or drop one of the rule files from [`rules/`](rules/) into your repository so yo
 | `create_collection` | Creates a collection in your account, public unless you ask for a private one. | `name`, `description`, `private` |
 | `add_to_collection` | Adds up to 20 works at the top of one of your collections; a work already there is left as it is. | `collection`, `works` (1 to 20) |
 | `remove_from_collection` | Takes up to 20 works out of one of your collections. The works stay on Memorables; the collection itself is never deleted. | `collection`, `works` (1 to 20) |
-| `list_vault_components` | The interactive components of the Memorables Vault (3D galleries, carousels, scroll effects, cursor trails, type in motion), each with what it is, where it runs, what it weighs gzipped, its collection, 2D or 3D, and whether it is free on the website. Ask in plain words ("React 3D carousel", "Fling", "free", "at most 8 KB") or narrow by facets. | `query`, `family`, `collection`, `platform`, `dimension`, `free`, `max_gzip_bytes` |
+| `list_vault_components` | The interactive components of the Memorables Vault (3D galleries, carousels, scroll effects, cursor trails, type in motion), each with what it is, where it runs, what it weighs gzipped, its collection, 2D or 3D, and whether it is free on the website. Ask in plain words ("React 3D carousel", "Fling", "free", "at most 8 KB") or narrow by facets. | `query`, `family`, `collection`, `platform`, `dimension`, `renderer`, `dependency`, `free`, `max_gzip_bytes`, `limit`, `offset` |
 | `get_vault_component` | One Vault component in full: when to use it, where it runs (vanilla JavaScript, React, Webflow), its weight, its settings with their ranges, its topics and its page. | `component` (slug, name or page) |
-| `get_vault_code` | The code of one Vault component in one format (React TSX by default, vanilla JavaScript or Webflow), with the theme and settings you ask for written into it, and the steps to install it. Included with annual Pro and Team plans, not quarterly Pro, Fling included (up to 20 requests a day). | `component`, `format`, `theme` (`dark` or `light`), `values`, `text` |
+| `get_vault_code` | The code of one Vault component in one format (React TSX by default, vanilla JavaScript or Webflow), with the theme and settings you ask for written into it, and the steps to install it. Use `react`, `vanilla` or `webflow` for `format`. Pro and Team include up to 20 code requests a day on either billing cycle. | `component`, `format`, `theme` (`dark` or `light`), `values`, `text` |
 
 Fourteen tools only read. `create_collection`, `add_to_collection` and `remove_from_collection` change your collections, and only when you ask. The server cannot rename or delete a collection, and it cannot touch your account.
 

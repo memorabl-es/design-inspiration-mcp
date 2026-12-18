@@ -8,7 +8,7 @@ alwaysApply: false
 
 Setup: https://memorabl.es/mcp/cursor (Add to Cursor, or `.cursor/mcp.json`: `{"mcpServers":{"memorables":{"url":"https://mcp.memorabl.es/mcp"}}}`)
 Endpoint: https://mcp.memorabl.es/mcp
-Access: Memorables Pro or Team for every tool, prompt and resource; Vault code (`get_vault_code`) with annual Pro or Team.
+Memorables Pro and Team include every tool, prompt and resource, including Vault code (`get_vault_code`), whether billed yearly or quarterly.
 
 Before designing or refactoring a visual page, hero, gallery, motion interaction or design system:
 

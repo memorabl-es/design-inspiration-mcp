@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-18",
   "serverVersion": "1.2.1",
-  "catalogVersion": "3c72bfab20c794e4",
-  "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
+  "catalogVersion": "07b624e3ecc86029",
+  "note": "Offline example generated with the Memorables MCP tools and in-memory transport. Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
     "params": {
@@ -16,6 +16,9 @@
     "structuredContent": {
       "total": 10,
       "of": 21,
+      "offset": 0,
+      "limit": 24,
+      "hasMore": false,
       "facets": {
         "platform": "react",
         "dimension": "3d"
@@ -60,8 +63,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "6.58 KB gzipped",
           "gzipBytes": 6739,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/bend-rail"
@@ -79,8 +84,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "6.82 KB gzipped",
           "gzipBytes": 6985,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 9,
           "url": "https://memorabl.es/vault/cover-flow"
@@ -98,8 +105,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "8.06 KB gzipped",
           "gzipBytes": 8253,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 9,
           "url": "https://memorabl.es/vault/globe"
@@ -117,8 +126,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "7.48 KB gzipped",
           "gzipBytes": 7664,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/orbit"
@@ -136,8 +147,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "7.70 KB gzipped",
           "gzipBytes": 7882,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/coil"
@@ -155,8 +168,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "7.59 KB gzipped",
           "gzipBytes": 7769,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/wheel"
@@ -174,8 +189,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "6.37 KB gzipped",
           "gzipBytes": 6521,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/arc"
@@ -193,8 +210,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "6.80 KB gzipped",
           "gzipBytes": 6963,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 9,
           "url": "https://memorabl.es/vault/helix"
@@ -212,8 +231,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "6.58 KB gzipped",
           "gzipBytes": 6736,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 8,
           "url": "https://memorabl.es/vault/barrel-feed"
@@ -231,8 +252,10 @@
             "Webflow"
           ],
           "dimension": "3d",
+          "renderer": "dom",
           "fileSize": "5.03 KB gzipped",
           "gzipBytes": 5153,
+          "dependencies": 0,
           "freeOnWebsite": false,
           "controls_count": 9,
           "url": "https://memorabl.es/vault/oblique"

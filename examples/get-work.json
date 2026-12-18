@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-18",
   "serverVersion": "1.2.1",
-  "catalogVersion": "3c72bfab20c794e4",
-  "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
+  "catalogVersion": "07b624e3ecc86029",
+  "note": "Offline example generated with the Memorables MCP tools and in-memory transport. Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
     "params": {

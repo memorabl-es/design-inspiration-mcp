@@ -19,11 +19,11 @@ https://mcp.memorabl.es/mcp
 - Claude and ChatGPT: add a custom connector with the address above.
 - Guides: https://memorabl.es/mcp/claude-code · https://memorabl.es/mcp/codex · https://memorabl.es/mcp/cursor · https://memorabl.es/mcp/claude · https://memorabl.es/mcp/chatgpt
 
-Access: every tool, prompt and resource needs Memorables **Pro** or **Team**. Any account can sign in and list them; Free and Plus accounts are refused at each call, with the one-click way to Pro (https://memorabl.es/pricing?checkout=pro). Vault code (`get_vault_code`) needs **annual Pro** or **Team**, Fling included (Fling is free on the website only). When a tool answers that a plan is required, say so as written and give the address it names.
+Every tool, prompt and resource, including `get_vault_code`, requires Memorables **Pro** or **Team** on either billing cycle. Free and Plus accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
 
 ## 2. Find references
 
-1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`.
+1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`. If `total` is zero, label any `related_works` as suggestions. Check `match.unconfirmed` and the work itself before making claims.
 2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `selectionHash`), or its whole archive (`scope: "archive"`). 12 works per call; page with `offset`.
 3. `get_work`, `get_creator`, `similar_works` — one work in full, a creator's works, works that look alike.
 4. `look_at_works` — up to 4 stills, only when the look itself must be judged.
@@ -36,7 +36,7 @@ Access: every tool, prompt and resource needs Memorables **Pro** or **Team**. An
 
 ## 4. Use a Vault component instead of writing one from scratch
 
-1. `list_vault_components` — ask as a person would ("React 3D carousel", "Fling", "free", "at most 8 KB", "WebGL" is read as 3D) or by facets: `family`, `collection` (`3d-carousels`, `scroll-galleries`, `cursor-and-type-effects`), `platform`, `dimension` (`2d`/`3d`), `free`, `max_gzip_bytes`.
+1. `list_vault_components` — ask as a person would ("React 3D carousel", "Fling", "free", "at most 8 KB", "WebGL" is read as 3D) or by facets: `family`, `collection` (`3d-carousels`, `scroll-galleries`, `cursor-and-type-effects`), `platform`, `dimension` (`2d`/`3d`), `renderer`, `dependency`, `free`, `max_gzip_bytes`, `limit`, `offset`.
 2. `get_vault_component` — what it is, its weight, its platforms, how it is driven, its settings and ranges.
 3. `get_vault_code` — one format per call (`react`, `vanilla`, `webflow`), `theme`, `values`, `text`; follow its `integration_notes`. Or the `add_vault_component` prompt.
 
