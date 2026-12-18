@@ -60,6 +60,22 @@ codex mcp add memorables --url https://mcp.memorabl.es/mcp
 
 Or add the address in the MCP servers of the Codex app. Codex asks you to sign in the first time it calls Memorables. Full guide: [memorabl.es/mcp/codex](https://memorabl.es/mcp/codex).
 
+### Antigravity
+
+The [`antigravity/`](antigravity/) folder is an Antigravity plugin: the Memorables MCP server and the `memorables-design-inspiration` skill. Clone this repository, then install it:
+
+```sh
+agy plugin install ./design-inspiration-mcp/antigravity
+```
+
+Or add the server alone to `~/.gemini/config/mcp_config.json`:
+
+```json
+{ "mcpServers": { "memorables": { "serverUrl": "https://mcp.memorabl.es/mcp" } } }
+```
+
+Antigravity opens Memorables in your browser the first time a tool runs: sign in, then choose Connect.
+
 ### VS Code, Cline, Windsurf, Grok, Raycast and other clients
 
 - **VS Code (GitHub Copilot):** run **MCP: Add Server** from the Command Palette, choose HTTP and paste `https://mcp.memorabl.es/mcp`. Copilot uses it in agent mode.
