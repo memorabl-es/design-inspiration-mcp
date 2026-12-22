@@ -94,9 +94,9 @@ https://mcp.memorabl.es/mcp
 - **Authentication:** OAuth 2.0. The first time you connect, Memorables opens in your browser: sign in if asked, then choose Connect.
 - **Discovery:** server card at [`https://memorabl.es/.well-known/mcp/server-card.json`](https://memorabl.es/.well-known/mcp/server-card.json) and [`https://mcp.memorabl.es/.well-known/mcp/server-card.json`](https://mcp.memorabl.es/.well-known/mcp/server-card.json), and machine-readable Markdown guide at [`https://memorabl.es/mcp.md`](https://memorabl.es/mcp.md).
 - **Version:** 1.3.0 (17 tools, 4 guided prompts, 3 resources).
-- **Access** · Every tool, prompt and resource, including `get_vault_code`, is included with **Pro** and **Team** on both billing cycles. Any account can sign in to see the available tools. Calling them requires an active subscription to one of these plans.
-  - **Pro** costs €180 a year or €75 a quarter for one person.
-  - **Team** costs €240 a year or €90 a quarter per seat, starting at two seats. Each member can use MCP and the Vault and read shared team collections.
+- **Access** · Every tool, prompt and resource, including `get_vault_code`, is included with **Pro** and **Team** billed monthly or yearly. Any account can sign in to see the available tools. Calling them requires an active subscription to one of these plans.
+  - **Pro** costs €29 a month or €204 a year for one person.
+  - **Team** costs €312 per seat a year, starting at two seats. Each member can use MCP and the Vault and read shared team collections.
   - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. Browsing the archive is free. A free account includes 50 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team.
 
 ## Finding an interaction
