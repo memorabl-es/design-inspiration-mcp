@@ -14,10 +14,7 @@
   },
   "response": {
     "structuredContent": {
-      "total": 10,
-      "of": 21,
       "offset": 0,
-      "limit": 24,
       "hasMore": false,
       "facets": {
         "platform": "react",

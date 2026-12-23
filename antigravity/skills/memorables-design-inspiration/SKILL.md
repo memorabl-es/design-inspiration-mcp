@@ -13,8 +13,8 @@ Every tool, prompt and resource, including `get_vault_code`, requires Memorables
 
 ## 2. Find references
 
-1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`. If `total` is zero, the closest works come in `related_works`, each with `match`: what it has from the request and what it lacks; present them as close, never exact, and check the work itself before making claims. Page with `offset`.
-2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `selectionHash`), or its whole archive (`scope: "archive"`). 12 works per call; page with `offset`.
+1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`. If `works` is empty, the closest works come in `related_works`, each with `match`: what it has from the request and what it lacks; present them as close, never exact, and check the work itself before making claims. Page with `offset`.
+2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `selectionHash`), or its latest works (`scope: "archive"`). 12 works per call; page with `offset`.
 3. `get_work`, `get_creator`, `similar_works` — one work in full, a creator's works, works that look alike (the last two page with `offset`).
 4. `look_at_works` — up to 4 works: a still for an image, four frames along the motion for a video; only when the look or the motion itself must be judged.
 
@@ -26,7 +26,7 @@ Every tool, prompt and resource, including `get_vault_code`, requires Memorables
 
 ## 4. Use a Vault component instead of writing one from scratch
 
-1. `list_vault_components` — ask as a person would ("React 3D carousel", "Fling", "free", "at most 8 KB", "WebGL" is read as 3D) or by facets: `family`, `collection` (`3d-carousels`, `scroll-galleries`, `cursor-and-type-effects`), `platform`, `dimension` (`2d`/`3d`), `renderer`, `dependency`, `free`, `max_gzip_bytes`, `limit`, `offset`.
+1. `list_vault_components` — ask as a person would ("React 3D carousel", "Fling", "free", "at most 8 KB", "WebGL" is read as 3D) or by facets: `family`, `collection` (`3d-carousels`, `scroll-galleries`, `cursor-and-type-effects`), `platform`, `dimension` (`2d`/`3d`), `renderer`, `dependency`, `free`, `max_gzip_bytes`, `limit`, `offset`. The 12 that fit best come back: narrow to find others.
 2. `get_vault_component` — what it is, its weight, its platforms, how it is driven, its settings and ranges.
 3. `get_vault_code` — one format per call (`react`, `vanilla`, `webflow`), `theme`, `values`, `text`; follow its `integration_notes`, and read `ignored`: tell the person which setting was not applied, and why. Or the `add_vault_component` prompt.
 
@@ -38,5 +38,6 @@ The code is licensed to the member for their own and their clients' projects: ne
 
 ## Always
 
+- Never state or estimate how many works, creators or components Memorables holds: it does not share totals or full lists. Offer a search instead.
 - Name the creator and link the Memorables page (`url`) of every work shown or used.
 - Change a member's collections only when asked (`create_collection`, `add_to_collection`, `remove_from_collection`), and say what was done with the collection's page.
