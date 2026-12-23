@@ -2,7 +2,7 @@
 
 Setup (Codex): `codex mcp add memorables --url https://mcp.memorabl.es/mcp`
 Guide: https://memorabl.es/mcp/codex
-Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed monthly or yearly.
+Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed monthly or yearly. Pro billed monthly opens 10 components a month: ask the person before opening one that would count.
 
 For UI design, landing pages, design systems or motion work in this repository:
 

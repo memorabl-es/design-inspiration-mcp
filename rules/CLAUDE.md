@@ -2,7 +2,7 @@
 
 Setup (Claude Code): `claude mcp add --transport http memorables https://mcp.memorabl.es/mcp`, then `/mcp` › `memorables` › Connect.
 Guide: https://memorabl.es/mcp/claude-code
-Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed monthly or yearly.
+Memorables Pro and Team include every tool, prompt and resource, including the components' code (`get_vault_code`), whether billed monthly or yearly. Pro billed monthly opens 10 components a month: ask the person before opening one that would count.
 
 When designing a new page, hero section, landing layout, art direction system or interactive component:
 
