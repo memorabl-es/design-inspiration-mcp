@@ -160,7 +160,7 @@ Clients that read MCP resources can attach these read-only documents as context 
 | `memorables://topics` | The topic pages: the address of each, its pages as built and the hash of each page's selection. |
 | `memorables://vault/catalog` | How the Vault's interactive components are organized: collections with their pages, families, platforms and the license. To find a component, use `list_vault_components`. |
 
-The server gives no totals. One account is shown part of the archive through an assistant, never all of it. The whole archive is open to browse on [memorabl.es](https://memorabl.es/explore).
+The archive is open to browse on [memorabl.es](https://memorabl.es/explore).
 
 Example answers, generated from the live catalogue and dated, are in [`examples/`](examples/): [`get-topic.json`](examples/get-topic.json), [`get-work.json`](examples/get-work.json), [`list-vault-components.json`](examples/list-vault-components.json). An agent skill describing the whole workflow is in [`SKILL.md`](SKILL.md).
 
