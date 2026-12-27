@@ -97,7 +97,7 @@ https://mcp.memorabl.es/mcp
 - **Access** · Every tool, prompt and resource, including `get_vault_code`, is included with **Pro** and **Team** billed monthly or yearly. Any account can sign in to see the available tools. Calling them requires an active subscription to one of these plans.
   - **Pro** costs €29 a month or €204 a year for one person. Billed yearly, it opens every interactive component in the Vault. Billed monthly, it opens 10 of them a month. Each one counts once, then stays open for as long as you have Pro.
   - **Team** costs €312 per seat a year, starting at two seats. Each member can use MCP and the Vault and read shared team collections.
-  - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. On the website, no work, topic or creator page needs an account. A free account opens up to 200 works in [Explore](https://memorabl.es), in each category and in any search, and includes 50 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team, and it never counts toward the 10.
+  - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. On the website, no work, topic or creator page needs an account. A free account opens up to 200 works in [Explore](https://memorabl.es), 100 in each category and 12 results per search, and includes 20 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team, and it never counts toward the 10.
 
 ## Finding an interaction
 
