@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-27",
   "serverVersion": "1.3.0",
-  "catalogVersion": "4adaf937dcfde05b",
+  "catalogVersion": "c15e90a148edf7b8",
   "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
@@ -52,8 +52,8 @@
           "name": "Bend Rail",
           "family": "editorial-scroll",
           "collection": "3d-carousels",
-          "kind": "Curved Image Carousel Component",
-          "lead": "An endless image rail that bends into an arc with its own speed and lies flat again at rest.",
+          "kind": "Curved Image Carousel",
+          "lead": "An endless row of photos that bends into an arc as it speeds up and flattens again as it slows down.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -73,8 +73,8 @@
           "name": "Cover Flow",
           "family": "editorial-scroll",
           "collection": "3d-carousels",
-          "kind": "3D Image Carousel Component",
-          "lead": "A 3D image carousel: one photo faces you, the others stand on edge and lean with speed.",
+          "kind": "3D Coverflow Carousel",
+          "lead": "A coverflow carousel in 3D: one photo faces the visitor, the others stand on edge, and the row comes to rest with a picture in front.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -90,12 +90,33 @@
           "url": "https://memorabl.es/vault/cover-flow"
         },
         {
+          "slug": "barrel-feed",
+          "name": "Barrel Feed",
+          "family": "editorial-scroll",
+          "collection": "scroll-galleries",
+          "kind": "3D Vertical Carousel",
+          "lead": "A vertical feed of photos that curves with the scroll speed, outward on the way down and inward on the way up, and flattens as it slows.",
+          "platforms": [
+            "Vanilla JS",
+            "React",
+            "Webflow"
+          ],
+          "dimension": "3d",
+          "renderer": "dom",
+          "fileSize": "6.58 KB gzipped",
+          "gzipBytes": 6736,
+          "dependencies": 0,
+          "freeOnWebsite": false,
+          "controls_count": 8,
+          "url": "https://memorabl.es/vault/barrel-feed"
+        },
+        {
           "slug": "globe",
           "name": "Globe",
           "family": "volumes-and-wheels",
           "collection": "3d-carousels",
-          "kind": "3D Photo Sphere Gallery Component",
-          "lead": "Images wound round a 3D globe you spin, tilt and throw, the far ones fading into the page.",
+          "kind": "3D Image Sphere Gallery",
+          "lead": "A 3D sphere of photos that visitors spin, tilt and throw. It swells with speed, and the pictures on the far side fade into the page.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -115,8 +136,8 @@
           "name": "Orbit",
           "family": "volumes-and-wheels",
           "collection": "3d-carousels",
-          "kind": "3D Ring Image Carousel Component",
-          "lead": "Images standing in 3D rings you spin and tilt, each ring turning against the one above.",
+          "kind": "3D Circular Image Gallery",
+          "lead": "Square photos standing in a 3D ring that visitors spin and tilt. With two or three rings, each one turns against its neighbor.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -136,8 +157,8 @@
           "name": "Coil",
           "family": "volumes-and-wheels",
           "collection": "3d-carousels",
-          "kind": "3D Ribbon Image Gallery Component",
-          "lead": "A ribbon of images winding down a 3D column you spin and tilt, turning like a screw.",
+          "kind": "3D Cylinder Image Gallery",
+          "lead": "A ribbon of photos that winds down an invisible 3D column. Visitors spin and tilt it, and each picture keeps its own proportions.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -157,8 +178,8 @@
           "name": "Wheel",
           "family": "volumes-and-wheels",
           "collection": "3d-carousels",
-          "kind": "Rotating Image Wheel Component",
-          "lead": "Images lying flat in a ring round a centre, seen from above and turning, or standing to face you.",
+          "kind": "Rotating Image Wheel",
+          "lead": "Up to sixteen photos in a wheel that visitors turn by hand, seen from above, lying flat or standing up to face them.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -178,8 +199,8 @@
           "name": "Arc",
           "family": "editorial-scroll",
           "collection": "3d-carousels",
-          "kind": "Arched Image Carousel Component",
-          "lead": "An endless arched carousel of photos that flexes and squashes with momentum, snaps to centre and expands smoothly on click.",
+          "kind": "Arched Carousel with Zoom",
+          "lead": "An endless arched carousel that flexes with speed. A click lifts a photo off the curve, straightens it and enlarges it in the middle of the screen.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -199,8 +220,8 @@
           "name": "Helix",
           "family": "editorial-scroll",
           "collection": "scroll-galleries",
-          "kind": "3D Spiral Scroll Gallery Component",
-          "lead": "Images on a 3D spiral staircase you climb by scroll or drag, stretching like a spring with speed.",
+          "kind": "3D Spiral Image Gallery",
+          "lead": "Photos on a 3D spiral staircase that visitors climb by scrolling or dragging. Speed stretches it like a spring, and it bounces back as it slows down.",
           "platforms": [
             "Vanilla JS",
             "React",
@@ -216,33 +237,12 @@
           "url": "https://memorabl.es/vault/helix"
         },
         {
-          "slug": "barrel-feed",
-          "name": "Barrel Feed",
-          "family": "editorial-scroll",
-          "collection": "scroll-galleries",
-          "kind": "Curved Scroll Gallery Component",
-          "lead": "A vertical image feed that curves onto a barrel as it scrolls and lies flat again at rest.",
-          "platforms": [
-            "Vanilla JS",
-            "React",
-            "Webflow"
-          ],
-          "dimension": "3d",
-          "renderer": "dom",
-          "fileSize": "6.58 KB gzipped",
-          "gzipBytes": 6736,
-          "dependencies": 0,
-          "freeOnWebsite": false,
-          "controls_count": 8,
-          "url": "https://memorabl.es/vault/barrel-feed"
-        },
-        {
           "slug": "oblique",
           "name": "Oblique",
           "family": "editorial-scroll",
           "collection": "scroll-galleries",
-          "kind": "3D Angled Scroll Gallery Component",
-          "lead": "An angled 3D wall of alternating counter-scrolling photo columns framed by live camera pitch, yaw, roll and edge vignette.",
+          "kind": "Tilted 3D Image Marquee",
+          "lead": "A tilted 3D wall of photo columns sliding in opposite directions, with pictures that fill the screen to its corners at any camera angle.",
           "platforms": [
             "Vanilla JS",
             "React",

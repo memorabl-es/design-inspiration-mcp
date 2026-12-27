@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-27",
   "serverVersion": "1.3.0",
-  "catalogVersion": "4adaf937dcfde05b",
+  "catalogVersion": "c15e90a148edf7b8",
   "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
@@ -22,7 +22,7 @@
         "website": "http://alex.mn"
       },
       "category": "Web",
-      "caption": "An interactive website footer for One Design, a set of everyday design tools that run in the browser, where the cursor becomes a soap bubble that magnifies and bends the wordmark.",
+      "caption": "A soap bubble trails the cursor across the giant wordmark in One Design’s website footer and comes to rest on the O, which swells to fill it edge to edge.",
       "tags": [
         "footer",
         "website",
@@ -44,7 +44,7 @@
       "image": "https://media.memorabl.es/works/one-design-footer-540.webp",
       "width": 3366,
       "height": 2074,
-      "visual": "On black, the giant off-white wordmark One Design sits above columns of small links (Optimise, Brand, Privacy, One Design); a clear soap bubble with an iridescent rainbow rim follows the cursor across the letters, magnifying and bending them, sheds small droplets that drift beside it, swells over the g, then rolls back to the O.",
+      "visual": "On black, the off-white words “One Design” span the screen above four columns of small links, with faint outlines of the same words behind. The clear bubble wobbles from letter to letter, its rim lit in rainbow colors, and bends whatever lies under it, while a tiny bead stays close to the pointer. Now and then a second blob buds off and melts back in. The links lead to tools that run in the browser, such as Compress, Cutout and Palette, and the bubble is live at the bottom of one.design.",
       "tags_by_family": {
         "platform": [
           "website"

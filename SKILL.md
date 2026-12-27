@@ -24,7 +24,7 @@ Every tool, prompt and resource, including `get_vault_code`, requires Memorables
 ## 2. Find references
 
 1. `search_works` — plain words, narrowed by `tool`, `technique`, `style`, `format`, `color` (14 canonical colors or a hex), `kind` (`video` or `image`), `category`, `sort`. If `works` is empty, the closest works come in `related_works`, each with `match`: what it has from the request and what it lacks; present them as close, never exact, and check the work itself before making claims. Page with `offset`.
-2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `selectionHash`), or its latest works (`scope: "archive"`). 12 works per call; page with `offset`.
+2. `get_topic` — a topic page's works exactly as memorabl.es shows them (`scope: "page"`, default, with `next_page` when another follows), or its latest works (`scope: "archive"`). 12 works per call; page with `offset`.
 3. `get_work`, `get_creator`, `similar_works` — one work in full, a creator's works, works that look alike (the last two page with `offset`).
 4. `look_at_works` — up to 4 works: a still for an image, four frames along the motion for a video; only when the look or the motion itself must be judged.
 

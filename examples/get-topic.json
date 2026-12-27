@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-27",
   "serverVersion": "1.3.0",
-  "catalogVersion": "4adaf937dcfde05b",
+  "catalogVersion": "c15e90a148edf7b8",
   "note": "Generated from the Memorables MCP server answering a Pro member (workers/mcp/test/e2e.mjs). Live answers follow the catalogue as it changes.",
   "request": {
     "method": "tools/call",
@@ -17,22 +17,20 @@
     "structuredContent": {
       "slug": "best-logos-2026",
       "name": "Logos of 2026",
-      "about": "A logo is the smallest sign a brand owns: a symbol, a wordmark or both, drawn to be recognized at any size. The strongest logos rest on one simple idea that still reads when animated, rendered in 3D or printed in one color. Those shared in 2026 show marks drawn on visible construction grids and bezier curves, symbols in glass, chrome and brushed metal, logos that answer the cursor and generative marks that never settle on one form. Raison Logo by Anagram fans open a half sunburst of rays like an idea dawning. In piqy Food Logo by Fabian Arbor, the P symbol is cut from a new food at every beat, salmon, egg, sushi or toast, while the wordmark stays still. Born Logo Animation by s.engineering opens a silhouette hand to let the serif letter of its logo appear. They come from bank and software rebrands, young AI and fintech startups and studios’ own identities, by studios and designers such as Anagram, Pentagram, Motto, Studio Offgrid, s.engineering, Vadim Carazan and Ke Li.",
-      "pageCount": 1,
-      "catalogVersion": "4adaf937dcfde05b",
+      "about": "In the best logos of 2026, the symbol moved in with the name. For years the two had stood side by side, a drawing on the left and a word on the right. In Clever Move Logo Animation by Emanuel Costa, a horse gallops, leaps and stops, and two words slide out from behind it. It stays in mid-leap in the space between them, the one spot that needs no letter. Roll Logo Animation by Dmitry Lepisov cuts a corner off the R and puts the five dots of a die there. Artifact Logo by Yaël Bienenstock goes further. All eight letters give way to tiny posters and screens, and what remains is a bar and a dot, which happen to make an a. This suits a company nobody knows yet. A symbol on its own takes years to learn, and inside the name it comes with a caption. To test yours, delete the drawing and read what’s left out loud. You should still hear the whole name, and feel that something’s missing. The company logos, symbols and wordmarks here, all shared in 2026, are by designers and studios such as Koto, Josh Puckett, Lava, Studio Gruhl, Nguyen Le, Ke Li and Fabian Arbor.",
+      "catalogVersion": "c15e90a148edf7b8",
       "scope": "page",
       "page": 1,
       "offset": 0,
       "hasMore": true,
       "next_offset": 3,
       "url": "https://memorabl.es/inspiration/best-logos-2026",
-      "selectionHash": "5721fe2633abe9e28fce6b4aa94446d78e828d62b5847913886b85e8ecbfa30e",
       "works": [
         {
           "title": "One Design Footer",
           "creator": "Alex Marin",
           "category": "Web",
-          "caption": "An interactive website footer for One Design, a set of everyday design tools that run in the browser, where the cursor becomes a soap bubble that magnifies and bends the wordmark.",
+          "caption": "A soap bubble trails the cursor across the giant wordmark in One Design’s website footer and comes to rest on the O, which swells to fill it edge to edge.",
           "url": "https://memorabl.es/work/one-design-footer",
           "image": "https://media.memorabl.es/works/one-design-footer-540.webp",
           "kind": "video",
@@ -50,7 +48,7 @@
           "title": "Bitstack Wordmark",
           "creator": "Anagram",
           "category": "Branding",
-          "caption": "A wordmark animation for Bitstack, the bitcoin savings app, that walks through its letters as vector outlines and anchor points before they close into the finished logotype of its rebrand.",
+          "caption": "Bitstack’s letters are caught mid-edit in this wordmark animation, just as the square dot on the i swells into a circle and the t picks up a slanted shoulder.",
           "url": "https://memorabl.es/work/bitstack-wordmark",
           "image": "https://media.memorabl.es/works/bitstack-wordmark-540.webp",
           "kind": "video",
@@ -65,21 +63,21 @@
           ]
         },
         {
-          "title": "Instagram I Glyphs",
-          "creator": "Koto",
-          "category": "Typography",
-          "caption": "Wordmark explorations from the Instagram rebrand that cycle alternates for its opening I, from looped script to serif, testing how far a mark billions know can change and stay familiar.",
-          "url": "https://memorabl.es/work/instagram-i-glyphs",
-          "image": "https://media.memorabl.es/works/instagram-i-glyphs-540.webp",
+          "title": "Grok Bot Mascots",
+          "creator": "Benji Taylor",
+          "category": "Branding",
+          "caption": "Grok Bot’s mascot could pass for a shiny black ball in the logo, but the launch animation gives it away when the two white highlights start looking around.",
+          "url": "https://memorabl.es/work/grok-bot-mascots",
+          "image": "https://media.memorabl.es/works/grok-bot-mascots-540.webp",
           "kind": "video",
-          "date": "2026",
+          "date": "2026-08-21",
           "tags": [
-            "wordmark",
-            "logo",
-            "lettering",
-            "kinetic typography",
-            "rebrand",
-            "visual identity"
+            "mascot",
+            "character",
+            "logo animation",
+            "physics",
+            "playful",
+            "AI"
           ]
         }
       ]
