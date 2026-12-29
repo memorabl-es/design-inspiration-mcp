@@ -9,7 +9,7 @@ description: Ground UI, landing page, motion and brand work in real, credited de
 
 This plugin bundles the Memorables MCP server (`https://mcp.memorabl.es/mcp`, Streamable HTTP, OAuth 2.0). The first time a tool runs, Antigravity opens Memorables in the browser: sign in if asked, then choose Connect. Nothing else to install, no API key.
 
-Every tool, prompt and resource, including `get_vault_code`, requires Memorables **Pro** or **Team** on either billing cycle. Free and Plus accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
+Every tool, prompt and resource requires Memorables **Pro** or **Team**. `get_vault_code` also requires the **Vault**, an option of its own: without it, say so, share its [page](https://memorabl.es/vault), and never rebuild the component instead. Free accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
 
 ## 2. Find references
 

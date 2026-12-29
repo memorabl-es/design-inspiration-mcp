@@ -19,7 +19,7 @@ https://mcp.memorabl.es/mcp
 - Claude and ChatGPT: add a custom connector with the address above.
 - Guides: https://memorabl.es/mcp/claude-code · https://memorabl.es/mcp/codex · https://memorabl.es/mcp/cursor · https://memorabl.es/mcp/claude · https://memorabl.es/mcp/chatgpt
 
-Every tool, prompt and resource, including `get_vault_code`, requires Memorables **Pro** or **Team** on either billing cycle. Free and Plus accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
+Every tool, prompt and resource requires Memorables **Pro** or **Team**. `get_vault_code` also requires the **Vault**, an option of its own: without it, say so, share its [page](https://memorabl.es/vault), and never rebuild the component instead. Free accounts can connect and see the tools. Fling is free with an account on the website. When a tool requires an upgrade, explain the requirement and share the [plans](https://memorabl.es/pricing).
 
 ## 2. Find references
 
