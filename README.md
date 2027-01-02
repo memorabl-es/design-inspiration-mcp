@@ -98,7 +98,7 @@ https://mcp.memorabl.es/mcp
   - **Pro** costs €120 a year or €45 a quarter for one person.
   - **Team** costs €192 a year or €72 a quarter per member, starting at two members. Each member can use MCP and read shared team collections.
   - **The Vault**, our interactive components with their code, costs €96 a year for one person, or €72 a year with annual Pro or Team. It is also sold once for life at €149, in limited places.
-  - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. On the website, no work, topic or creator page needs an account. A free account opens up to 200 works in [Explore](https://memorabl.es), 100 in each category and 12 results per search, and includes 20 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team and the Vault, like every component.
+  - [Prices and plan details](https://memorabl.es/pricing) exclude VAT. On the website, no work, topic or creator page needs an account. A free account opens up to 140 works in [Explore](https://memorabl.es), 100 in each category and 12 results per search, and includes 20 saves and two public collections. You can try [Fling](https://memorabl.es/vault/fling) on the website and get its code there with a free account. Getting it through MCP requires Pro or Team and the Vault, like every component.
 
 ## Finding an interaction
 
